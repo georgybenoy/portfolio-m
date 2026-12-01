@@ -1,77 +1,84 @@
-# Georgy Benoy — Developer Portfolio
+# Georgy Benoy
 
-A clean, minimal, responsive personal developer portfolio built with React, Vite, and modern CSS.
+**Software Developer** | Computer Science & Engineering Student
 
-## Tech Stack
+I build thoughtful digital experiences by combining software development, modern web technologies, and AI-powered solutions.
 
-- **Framework:** React 19 + Vite
-- **Language:** JavaScript (ES Modules)
-- **Styling:** Custom CSS3 (CSS Variables, Flexbox, Grid)
-- **Icons:** Lucide React
+---
 
-## Project Structure
+## About Me
 
-```text
-├── public/
-│   └── resume.pdf          # Static resume PDF served at /resume.pdf
-├── src/
-│   ├── components/
-│   │   ├── Navbar.jsx      # Sticky responsive header with mobile menu
-│   │   ├── Hero.jsx        # Editorial introduction and geometric visual
-│   │   ├── About.jsx       # Personal intro, interests, and verified highlights
-│   │   ├── Skills.jsx      # Categorized technical skills
-│   │   ├── Projects.jsx    # Featured project grid
-│   │   ├── Education.jsx   # Academic background
-│   │   ├── Activities.jsx  # Community leadership and activities
-│   │   ├── Resume.jsx      # Resume download callout
-│   │   ├── Contact.jsx     # Direct email and social links
-│   │   └── Footer.jsx      # Minimal footer with back-to-top link
-│   ├── data/
-│   │   ├── projects.js     # Project entries
-│   │   └── skills.js       # Skill categories and activities
-│   ├── styles/
-│   │   ├── global.css      # Design tokens, base typography, reveal utilities
-│   │   └── components.css  # Section and component styles
-│   ├── App.jsx
-│   └── main.jsx
-├── index.html
-├── package.json
-└── vite.config.js
+I'm a Computer Science and Engineering undergraduate at **Providence College of Engineering** (`2023 – 2027`) interested in building practical software solutions and exploring modern web technologies and artificial intelligence.
+
+My focus areas include:
+
+- **Web Engineering** — Designing responsive interfaces and structured frontend architectures with React and modern CSS.
+- **Applied AI** — Building tool-using assistants and practical AI workflows that solve everyday problems.
+- **Computer Vision** — Exploring local, privacy-preserving visual analysis with Python, OpenCV, and MediaPipe.
+
+---
+
+## Technologies I Work With
+
+- **Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js, Python, FastAPI
+- **Database:** MySQL, PostgreSQL, Firebase, SQLite
+- **Tools & Technologies:** Git, GitHub, VS Code, Postman, OpenCV
+
+---
+
+## Featured Projects
+
+### The Silent Explorers
+An interactive educational platform exploring abandoned NASA equipment on the Moon and Mars through immersive storytelling.  
+**Tech:** React, TypeScript, CSS  
+**Links:** [GitHub](https://github.com/georgybenoy/the-silent-explorers) · [Live Demo](https://the-silent-explorers.vercel.app/)
+
+### Milo
+An AI-powered order assistant that answers questions about online store orders through tool-based interactions.  
+**Tech:** React, JavaScript, Gemini API
+
+### EdgeErgo
+A privacy-preserving ergonomic assessment system that uses computer vision to analyse workplace posture locally.  
+**Tech:** Python, OpenCV, MediaPipe
+
+### Memoir
+An AI-powered project focused on creating a modern digital experience.  
+**Tech:** React, JavaScript, AI  
+**Links:** [GitHub](https://github.com/georgybenoy/memoir.ai)
+
+---
+
+## Education
+
+- **Bachelor of Technology (B.Tech)** in Computer Science and Engineering  
+  Providence College of Engineering (`2023 – 2027`)
+
+---
+
+## Activities & Community Involvement
+
+- **μLearn PRC Campus Lead** — Leading peer-learning initiatives, guiding student developers, and coordinating technical learning circles on campus.
+- **IEDC PRC Involvement** — Participating in campus innovation activities, supporting student-led prototypes, and fostering problem-solving culture.
+- **Technical Workshops & Hackathons** — Contributing to hands-on coding workshops and hackathons focused on web engineering and applied AI.
+- **Collaborative Technology Projects** — Working alongside fellow developers and designers to ship practical software tools.
+
+---
+
+## Connect
+
+- **Email:** [georgyben05@gmail.com](mailto:georgyben05@gmail.com)
+- **LinkedIn:** [linkedin.com/in/georgy-benoy](https://www.linkedin.com/in/georgy-benoy)
+- **GitHub:** [github.com/georgybenoy](https://github.com/georgybenoy)
+
+---
+
+## Local Setup & Deployment
+
+Built with React, Vite, CSS3, and Lucide React.
+
+```bash
+npm install
+npm run dev      # Start local development server
+npm run build    # Build static production output in dist/
 ```
-
-## Getting Started
-
-1. **Install dependencies**
-
-   ```bash
-   npm install
-   ```
-
-2. **Start the development server**
-
-   ```bash
-   npm run dev
-   ```
-
-3. **Build for production**
-
-   ```bash
-   npm run build
-   ```
-
-4. **Preview the production build**
-
-   ```bash
-   npm run preview
-   ```
-
-## Updating Your Resume
-
-Replace `public/resume.pdf` with your latest PDF resume file. All download buttons across the site point to `/resume.pdf`.
-
-## Deployment
-
-This is a static React application and can be deployed to **Vercel**, **Netlify**, or **GitHub Pages**:
-
-- **Build command:** `npm run build`
-- **Output directory:** `dist`
