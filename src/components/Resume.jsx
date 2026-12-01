@@ -13,7 +13,7 @@ export default function Resume() {
           </div>
 
           <a
-            href="/resume.pdf"
+            href="./resume.pdf"
             download="Georgy_Benoy_Resume.pdf"
             className="btn btn--primary"
           >

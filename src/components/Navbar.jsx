@@ -64,7 +64,7 @@ export default function Navbar({ activeSection }) {
             ))}
           </ul>
           <a
-            href="/resume.pdf"
+            href="./resume.pdf"
             download="Georgy_Benoy_Resume.pdf"
             className="btn btn--secondary btn--sm"
           >
@@ -107,7 +107,7 @@ export default function Navbar({ activeSection }) {
             ))}
           </ul>
           <a
-            href="/resume.pdf"
+            href="./resume.pdf"
             download="Georgy_Benoy_Resume.pdf"
             className="btn btn--primary"
             style={{ width: '100%' }}
