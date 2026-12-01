@@ -1,0 +1,97 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3023 >>
+stream
+0.07 0.09 0.15 rg
+BT /F2 22 Tf 56 745 Td (Georgy Benoy) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 11 Tf 56 723 Td (Software Developer  |  Computer Science & Engineering Student) Tj ET
+0.15 0.39 0.92 rg
+BT /F1 9.5 Tf 56 707 Td (georgyben05@gmail.com  |  github.com/georgybenoy  |  linkedin.com/in/georgy-benoy) Tj ET
+0.90 0.91 0.92 RG 0.75 w
+56 695 m 556 695 l S
+0.15 0.39 0.92 rg
+BT /F2 9.5 Tf 56 679 Td (PROFILE) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 664 Td (Computer Science and Engineering student interested in building practical software solutions) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 650 Td (and exploring modern web technologies and artificial intelligence.) Tj ET
+0.15 0.39 0.92 rg
+BT /F2 9.5 Tf 56 630 Td (EDUCATION) Tj ET
+0.07 0.09 0.15 rg
+BT /F2 10.5 Tf 56 615 Td (Bachelor of Technology \(B.Tech\) - Computer Science and Engineering) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 10 Tf 56 601 Td (Providence College of Engineering  \(2023 - 2027\)) Tj ET
+0.15 0.39 0.92 rg
+BT /F2 9.5 Tf 56 581 Td (TECHNICAL SKILLS) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 566 Td (Frontend: HTML, CSS, JavaScript, React.js, Tailwind CSS) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 552 Td (Backend: Node.js, Express.js, Python, FastAPI) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 538 Td (Database: MySQL, PostgreSQL, Firebase, SQLite) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 524 Td (Tools & Technologies: Git, GitHub, VS Code, Postman, OpenCV) Tj ET
+0.15 0.39 0.92 rg
+BT /F2 9.5 Tf 56 504 Td (FEATURED PROJECTS) Tj ET
+0.07 0.09 0.15 rg
+BT /F2 10.5 Tf 56 489 Td (The Silent Explorers  \(React, TypeScript, CSS\)) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 9.8 Tf 56 476 Td (Interactive educational platform exploring abandoned NASA equipment on the Moon and Mars.) Tj ET
+0.15 0.39 0.92 rg
+BT /F1 9 Tf 56 463 Td (github.com/georgybenoy/the-silent-explorers  |  the-silent-explorers.vercel.app) Tj ET
+0.07 0.09 0.15 rg
+BT /F2 10.5 Tf 56 446 Td (Milo  \(React, JavaScript, Gemini API\)) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 9.8 Tf 56 433 Td (AI-powered order assistant answering questions about online store orders via tool interactions.) Tj ET
+0.07 0.09 0.15 rg
+BT /F2 10.5 Tf 56 416 Td (EdgeErgo  \(Python, OpenCV, MediaPipe\)) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 9.8 Tf 56 403 Td (Privacy-preserving ergonomic assessment system analysing workplace posture locally with computer vision.) Tj ET
+0.07 0.09 0.15 rg
+BT /F2 10.5 Tf 56 386 Td (Memoir  \(React, JavaScript, AI\)) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 9.8 Tf 56 373 Td (AI-powered project focused on creating a modern digital experience.) Tj ET
+0.15 0.39 0.92 rg
+BT /F1 9 Tf 56 360 Td (github.com/georgybenoy/memoir.ai) Tj ET
+0.15 0.39 0.92 rg
+BT /F2 9.5 Tf 56 340 Td (ACTIVITIES & COMMUNITY) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 325 Td (- uLearn PRC Campus Lead) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 311 Td (- IEDC PRC involvement) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 297 Td (- Technical workshops and hackathon participation) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 10 Tf 56 283 Td (- Collaborative technology projects) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003326 00000 n 
+0000003396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3471
+%%EOF
